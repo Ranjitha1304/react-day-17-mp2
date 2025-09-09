@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #333;
+  text-align: center;
+}
+
+.page {
+  padding: 20px;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+}
+
+.product-item {
+  margin: 10px 0;
+}
+
+.product-item a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.product-item a:hover {
+  text-decoration: underline;
+}
+
+.product-details {
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin: auto;
+  margin-top: 100px;
+}
